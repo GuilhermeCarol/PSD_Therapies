@@ -1,8 +1,12 @@
 # PSD_Therapies
 
-Catálogo público de packs de experiências demonstrativas do projeto **PSD Serious Game** em Godot 4.
+Repositório público de recursos comuns e packs de experiências demonstrativas do projeto **PSD Serious Game** em Godot 4.
 
 A aplicação consulta `terapias/catalogo.json` e permite descarregar individualmente os ficheiros de cada terapia para a pasta local do utilizador.
+
+## Recursos comuns
+
+A pasta `common/office/` está reservada ao modelo `office.glb`, partilhado por todas as terapias. O jogo deverá descarregar o modelo apenas quando não existir na instalação local (`user://environments/office/office.glb`). Esta pasta é independente do catálogo de terapias.
 
 ## Packs disponíveis
 
