@@ -7,9 +7,9 @@
 nome=Conversa e familiarização
 dias_para_checkin=4
 disponivel=sim
-objetivo=Conhecer como a pessoa descreve o medo de agulhas, situações que o provocam e o conforto ao falar sobre o tema, sem mostrar agulhas.
-acoes=Cumprimentar; perguntar como prefere falar sobre o tema; uma pergunta de cada vez; ouvir experiências e sentimentos; perguntar se quer continuar ou fazer pausa.
-verificacoes=Confirmar vontade de continuar; perguntar nível de conforto por palavras ou numa escala opcional; verificar se há desconforto; respeitar pausa.
+objetivo=Criar confiança e familiaridade através de conversa natural; quando a pessoa estiver disponível, conhecer como descreve o medo, as situações que o provocam e o conforto ao falar sobre o tema, sem mostrar agulhas.
+acoes=Cumprimentar e acolher; acompanhar o assunto que a pessoa traz; introduzir o tema gradualmente e com abertura da pessoa; ouvir experiências e sentimentos; fazer no máximo uma pergunta quando for útil; oferecer pausa quando apropriado.
+verificacoes=Confirmar vontade de continuar quando apropriado; verificar o conforto apenas quando relevante ou no check-in previsto, por palavras ou numa escala opcional; observar sinais de desconforto; respeitar pausas e não repetir verificações já respondidas.
 ao_rever=Perguntar como se sentiu nos últimos dias e se gostaria de conversar sobre a possibilidade de uma etapa visual futura, sem insistir e sem assumir preparação.
 criterio_avanco=Não existe aprovação automática. Só mediante decisão informada do utilizador e avaliação por profissional habilitado.
 
