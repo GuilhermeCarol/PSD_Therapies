@@ -3,7 +3,7 @@
   "therapies": [
     {
       "id": "tricofobia_seringas",
-      "title": "Medo de agulhas (tripanofobia)",
+      "title": "Tripanofobia",
       "summary": "Protótipo de conversa guiada com médico virtual; etapas visual e tátil ainda em preparação.",
       "status": "prototype"
     },

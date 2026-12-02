@@ -10,7 +10,7 @@ A pasta `common/office/` está reservada ao modelo `office.glb`, partilhado por 
 
 ## Packs disponíveis
 
-- **Tricofobia (Seringas)** — protótipo inicial com manifesto e prompt de demonstração. A designação clínica habitual do medo de agulhas é *tripanofobia*; o nome de interface conserva a designação do projeto.
+- **Tripanofobia** — protótipo inicial com manifesto e prompt de demonstração. O identificador interno `tricofobia_seringas` é mantido por compatibilidade com instalações existentes.
 - **Aracnofobia** — exemplo incompleto.
 - **Claustrofobia** — exemplo incompleto.
 
